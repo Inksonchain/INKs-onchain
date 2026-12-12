@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:14:33.281892+00:00",
+  "updatedAt": "2026-12-12T03:24:29.214825+00:00",
   "marketplaces": {
     "satflow": {
       "status": "partial",
@@ -7,7 +7,7 @@
       "floor": null,
       "floorUnit": null,
       "floorDerived": false,
-      "listed": 42,
+      "listed": 36,
       "volume": null,
       "volumeUnit": null,
       "change24h": null,
@@ -18,7 +18,7 @@
       "marketCap": null,
       "owners": null,
       "ownerPercent": null,
-      "checkedAt": "2026-12-11T10:14:33.609438+00:00"
+      "checkedAt": "2026-12-12T03:24:29.455914+00:00"
     },
     "ordnet": {
       "status": "ok",
@@ -26,8 +26,8 @@
       "floor": 22000,
       "floorUnit": "sats",
       "floorDerived": true,
-      "listed": 23,
-      "volume": "0.1665",
+      "listed": 22,
+      "volume": "0.1685",
       "volumeUnit": "BTC",
       "change24h": null,
       "change7d": null,
@@ -35,9 +35,9 @@
       "volume7dUnit": null,
       "supply": null,
       "marketCap": null,
-      "owners": 249,
+      "owners": 250,
       "ownerPercent": 25,
-      "checkedAt": "2026-12-11T10:14:35.876298+00:00"
+      "checkedAt": "2026-12-12T03:24:31.142667+00:00"
     },
     "orddropz": {
       "status": "unavailable",
@@ -56,7 +56,7 @@
       "marketCap": null,
       "owners": null,
       "ownerPercent": null,
-      "checkedAt": "2026-12-11T10:14:37.143119+00:00",
+      "checkedAt": "2026-12-12T03:24:32.550754+00:00",
       "note": "No public extractable stats found; source may require authentication or its markup may have changed."
     }
   },
