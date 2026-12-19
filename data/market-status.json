@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:37:53.763399+00:00",
+  "updatedAt": "2026-12-19T18:48:51.310701+00:00",
   "marketplaces": {
     "satflow": {
       "status": "partial",
@@ -18,7 +18,7 @@
       "marketCap": null,
       "owners": null,
       "ownerPercent": null,
-      "checkedAt": "2026-12-19T14:37:54.123040+00:00"
+      "checkedAt": "2026-12-19T18:48:51.664347+00:00"
     },
     "ordnet": {
       "status": "ok",
@@ -37,7 +37,7 @@
       "marketCap": null,
       "owners": 251,
       "ownerPercent": 25,
-      "checkedAt": "2026-12-19T14:37:55.982806+00:00"
+      "checkedAt": "2026-12-19T18:48:53.946297+00:00"
     },
     "orddropz": {
       "status": "unavailable",
@@ -56,7 +56,7 @@
       "marketCap": null,
       "owners": null,
       "ownerPercent": null,
-      "checkedAt": "2026-12-19T14:37:57.339700+00:00",
+      "checkedAt": "2026-12-19T18:48:55.289178+00:00",
       "note": "No public extractable stats found; source may require authentication or its markup may have changed."
     }
   },
